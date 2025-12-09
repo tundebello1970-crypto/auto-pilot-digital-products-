@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "the-talking-calabash",
+    "title": "The Talking Calabash",
+    "short_description": "A calabash that teaches a poor girl wisdom and humbles greedy villagers.",
+    "long_description": "Full story text here...",
+    "category": "Moonlight Stories",
+    "tags": [
+      "folktale",
+      "wisdom"
+    ],
+    "price_cents": 299,
+    "currency": "USD",
+    "formats": [
+      {
+        "type": "pdf",
+        "file_key": "uploads/batch-009/talking-calabash.pdf"
+      }
+    ],
+    "hero_image": "/sample-assets/sample-cover.jpg",
+    "status": "published"
+  },
+  {
+    "slug": "koko-and-the-drumming-tree",
+    "title": "Koko and the Drumming Tree",
+    "short_description": "A lonely boy finds a magical tree that drums itself.",
+    "category": "Moonlight Stories",
+    "tags": [
+      "adventure"
+    ],
+    "price_cents": 199,
+    "currency": "USD",
+    "formats": [
+      {
+        "type": "pdf",
+        "file_key": "uploads/batch-009/koko-drumming-tree.pdf"
+      }
+    ],
+    "hero_image": "/sample-assets/sample-cover.jpg",
+    "status": "published"
+  }
+]
